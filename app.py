@@ -61,7 +61,7 @@ def extract_medicines(image, api_key):
         return f"An error occurred: {str(e)}"
 
 # Create the Gradio interface
-with gr.Blocks(title="Prescription Medicine Extractor") as app:
+with gr.Blocks(title="Prescription Medicine Extractor", theme=gr.themes.Ocean()) as app:
     gr.Markdown("# Medicine Name Extractor from Prescriptions")
     gr.Markdown("Upload a prescription image and enter your Groq API key to extract medicine names")
     
